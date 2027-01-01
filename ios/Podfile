@@ -60,13 +60,5 @@ target 'RunAnywhereStarter' do
         build_config.build_settings['CLANG_CXX_LANGUAGE_STANDARD'] = 'gnu++17'
       end
     end
-
-    # The RunAnywhere core pod asks for Swift 6, but its Swift code does not compile in
-    # that language mode yet. Remove this once the SDK's podspec asks for Swift 5.
-    installer.pods_project.targets.select { |target| target.name == 'RunAnywhereCore' }.each do |target|
-      target.build_configurations.each do |build_config|
-        build_config.build_settings['SWIFT_VERSION'] = '5.0'
-      end
-    end
   end
 end
