@@ -179,7 +179,7 @@ memory requirement, not the exact download size.
 | `lfm2.5-230m-q4_k_m` | LLM, alternative | llama.cpp | 186 MB |
 | `lfm2.5-vl-450m-q4_k_m` | VLM, the default | llama.cpp | 700 MB |
 | `lfm2.5-vl-3b-q4_k_m` | VLM | llama.cpp | 2.3 GB |
-| `mlx-lfm2.5-vl-3b-4bit` | VLM, registered on iOS only | MLX | 2.6 GB |
+| `mlx-lfm2.5-vl-3b-4bit` | VLM, registered only where MLX runs (physical iOS devices) | MLX | 2.6 GB |
 | `sherpa-onnx-whisper-tiny.en` | STT | Sherpa | 75 MB |
 | `vits-piper-en_US-lessac-medium` | TTS | Sherpa | 65 MB |
 | `silero-vad` | VAD, used by the voice pipeline | ONNX | 2 MB |

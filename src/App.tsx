@@ -44,10 +44,11 @@ const App: React.FC = () => {
         // package is still installed on all platforms, but register() itself
         // resolves to false on Android/Simulator, so this is additive and safe
         // to call unconditionally.
+        let mlxAvailable = false;
         try {
           const { MLX } = await import('@runanywhere/mlx');
-          const mlxRegistered = await MLX.register();
-          if (!mlxRegistered) {
+          mlxAvailable = await MLX.register();
+          if (!mlxAvailable) {
             console.log('MLX backend not available on this device');
           }
         } catch (mlxError) {
@@ -55,7 +56,7 @@ const App: React.FC = () => {
         }
 
         // Register default models
-        await registerDefaultModels();
+        await registerDefaultModels(mlxAvailable);
 
         console.log('RunAnywhere SDK initialized successfully');
       } catch (error) {
