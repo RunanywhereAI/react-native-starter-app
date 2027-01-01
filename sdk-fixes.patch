@@ -52,6 +52,19 @@
      def prebuiltDir = new File(ndkHome, "toolchains/llvm/prebuilt/${androidNdkHostTag()}")
      if (!prebuiltDir.isDirectory()) {
          throw new GradleException("Android NDK prebuilt directory not found: ${prebuiltDir}")
+--- a/core/ios/HybridAudioCapture.swift
++++ b/core/ios/HybridAudioCapture.swift
+@@ -321,8 +321,8 @@ class HybridAudioCapture: HybridAudioCaptureSpec {
+ 
+         // RMS→dB→[0,1] lives in commons (`rac_audio_compute_level_normalized`)
+         // via the AudioCaptureLevel ObjC++ bridge — no local DSP here.
+-        let normalizedLevel = AudioCaptureLevel.normalizedFromFloat32Samples(
+-            channelData.pointee,
++        let normalizedLevel = AudioCaptureLevel.normalized(
++            fromFloat32Samples: channelData.pointee,
+             count: frames
+         )
+ 
 --- a/llamacpp/android/build.gradle
 +++ b/llamacpp/android/build.gradle
 @@ -119,19 +119,6 @@ def useLocalBuild = project.findProperty("runanywhere.useLocalNatives")?.toBoole
