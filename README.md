@@ -48,7 +48,7 @@ once the models are on disk.
   incompatible Yarn Classic format.
 - iOS: macOS, a recent Xcode, CocoaPods. The deployment target is 17.5.
 - Android: Android Studio, JDK 17, compile and target SDK 36, build tools 36.0.0,
-  NDK 28.0.13004108. Minimum supported device is API 24.
+  NDK 28.0.13004108, CMake 3.30.5. Minimum supported device is API 24.
 - A physical device. Models are slow on simulators, and the MLX and Hexagon NPU backends
   only exist on real hardware.
 
