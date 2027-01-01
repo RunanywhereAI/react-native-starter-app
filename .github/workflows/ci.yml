@@ -65,8 +65,8 @@ jobs:
 
   ios:
     name: Build (iOS Simulator)
-    # The SDK needs Xcode 26, which only the macOS 26 image has.
-    runs-on: macos-latest
+    # The SDK needs Xcode 26.
+    runs-on: macos-26
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v7
