@@ -14,7 +14,7 @@ import {
 // See: runanywhere-sdks/examples/react-native/RunAnywhereAI/src/services/ModelCatalogBootstrap.ts
 export const MODEL_IDS = {
   llm: 'qwen3.5-0.8b-q4_k_m', // Qwen3.5 - smallest current-generation chat model
-  vlm: 'smolvlm-500m-instruct-q8_0', // SmolVLM - ultra-light vision model
+  vlm: 'lfm2.5-vl-450m-q4_k_m', // LFM2.5-VL - smallest current-generation vision model
   stt: 'sherpa-onnx-whisper-tiny.en',
   tts: 'vits-piper-en_US-lessac-medium',
 } as const;
@@ -22,7 +22,7 @@ export const MODEL_IDS = {
 /** Display names, kept beside the ids they belong to. */
 export const MODEL_NAMES = {
   llm: 'Qwen3.5 0.8B Q4_K_M',
-  vlm: 'SmolVLM 500M Instruct',
+  vlm: 'LFM2.5-VL 450M Q4_K_M',
   stt: 'Sherpa Whisper Tiny (ONNX)',
   tts: 'Piper TTS (US English - Medium)',
 } as const;
@@ -374,25 +374,31 @@ export const registerDefaultModels = async () => {
     memoryRequirementBytes: 190_000_000,
   });
 
-  // VLM Model - SmolVLM 500M (ultra-lightweight vision-language model, ~600MB)
-  // Single tar.gz bundle (weights + mmproj) served by the RunAnywhere release
-  // mirror. Runs on the LlamaCPP backend under the MULTIMODAL category.
-  // `archiveUrl` replaces the removed `artifactType` knob — the SDK infers the
-  // archive type from the url.
+  // VLM Model - LiquidAI LFM2.5-VL 450M Q4_K_M (~420MB total, iOS + Android)
+  // Multi-file download: main weights + mmproj vision projector. Both files are
+  // needed; without the projector the model loads as text-only.
   await RunAnywhere.models.register({
     id: MODEL_IDS.vlm,
-    name: 'SmolVLM 500M Instruct',
-    archiveUrl:
-      'https://github.com/RunanywhereAI/sherpa-onnx/releases/download/runanywhere-vlm-models-v1/smolvlm-500m-instruct-q8_0.tar.gz',
+    name: MODEL_NAMES.vlm,
+    files: [
+      {
+        url: 'https://huggingface.co/LiquidAI/LFM2.5-VL-450M-GGUF/resolve/1abed04b6fe71314d8c446a1371c03d7c332266d/LFM2.5-VL-450M-Q4_K_M.gguf',
+        filename: 'LFM2.5-VL-450M-Q4_K_M.gguf',
+        required: true,
+      },
+      {
+        url: 'https://huggingface.co/LiquidAI/LFM2.5-VL-450M-GGUF/resolve/1abed04b6fe71314d8c446a1371c03d7c332266d/mmproj-LFM2.5-VL-450m-BF16.gguf',
+        filename: 'mmproj-LFM2.5-VL-450m-BF16.gguf',
+        required: true,
+      },
+    ],
     framework: InferenceFramework.INFERENCE_FRAMEWORK_LLAMA_CPP,
     category: ModelCategory.MODEL_CATEGORY_MULTIMODAL,
-    memoryRequirementBytes: 600_000_000,
+    memoryRequirementBytes: 700_000_000,
   });
 
   // VLM Model - LiquidAI LFM2.5-VL 3B Q4_K_M (~2.3GB total, iOS + Android)
-  // Multi-file download: main Q4_K_M weights + Q8_0 mmproj vision projector.
-  // Same gguf+mmproj pairing the SmolVLM bundle above ships pre-archived, just
-  // fetched straight from the upstream repo instead of a tar.gz mirror.
+  // Same pairing of weights and vision projector as the 450M row above.
   await RunAnywhere.models.register({
     id: 'lfm2.5-vl-3b-q4_k_m',
     name: 'LFM2.5-VL 3B Q4_K_M',

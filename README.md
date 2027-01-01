@@ -19,7 +19,7 @@ and a voice agent. Inference runs locally through the SDK's C++ core, so apart f
 downloading the model files there is no server involved. Copy a screen, point it at your own
 model, and you have the shape of a real app.
 
-Every `@runanywhere/*` package is pinned to 0.20.19.
+Every `@runanywhere/*` package is pinned to 0.21.0.
 
 ## What it demonstrates
 
@@ -49,8 +49,8 @@ once the models are on disk.
 - iOS: macOS, a recent Xcode, CocoaPods. The deployment target is 17.5.
 - Android: Android Studio, JDK 17, compile and target SDK 36, build tools 36.0.0,
   NDK 28.0.13004108, CMake 3.30.5. Minimum supported device is API 24.
-- A physical device. Models are slow on simulators, and the MLX and Hexagon NPU backends
-  only exist on real hardware.
+- A physical device. Models are slow on simulators, and the MLX backend only exists on
+  real hardware.
 
 ## Setup
 
@@ -136,9 +136,9 @@ LlamaCPP.register();
 ONNX.register();
 ```
 
-MLX (Apple, physical iOS devices only) and QHexRT (Qualcomm Hexagon NPU) are registered the
-same way but tolerate failure: `register()` resolves to `false` where the backend cannot
-run, so the calls are safe on every platform.
+MLX (Apple, physical iOS devices only) is registered the same way but tolerates failure:
+`register()` resolves to `false` where the backend cannot run, so the call is safe on every
+platform.
 
 `registerDefaultModels()` in `src/services/ModelService.tsx` then puts the catalog entries
 into the SDK registry. Registration records metadata only. Downloading and loading happen
@@ -177,7 +177,7 @@ memory requirement, not the exact download size.
 |----|------|---------|------|
 | `qwen3.5-0.8b-q4_k_m` | LLM, the default | llama.cpp | 533 MB |
 | `lfm2.5-230m-q4_k_m` | LLM, alternative | llama.cpp | 186 MB |
-| `smolvlm-500m-instruct-q8_0` | VLM, the default | llama.cpp | 600 MB |
+| `lfm2.5-vl-450m-q4_k_m` | VLM, the default | llama.cpp | 700 MB |
 | `lfm2.5-vl-3b-q4_k_m` | VLM | llama.cpp | 2.3 GB |
 | `mlx-lfm2.5-vl-3b-4bit` | VLM, registered on iOS only | MLX | 2.6 GB |
 | `sherpa-onnx-whisper-tiny.en` | STT | Sherpa | 75 MB |
@@ -215,9 +215,8 @@ model such as a GGUF paired with its mmproj vision projector. Non-LLM models als
 | `@runanywhere/llamacpp` | GGUF LLM and VLM inference |
 | `@runanywhere/onnx` | Sherpa ONNX speech: STT, TTS, VAD |
 | `@runanywhere/mlx` | Apple MLX, physical iOS devices |
-| `@runanywhere/qhexrt` | Qualcomm Hexagon NPU, Android arm64 only |
 
-All six are pinned to the same version. The SDK bridges to its C++ core through
+All five are pinned to the same version. The SDK bridges to its C++ core through
 NitroModules, a JSI HybridObject, so `react-native-nitro-modules` is a required peer
 dependency.
 

@@ -2345,12 +2345,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@runanywhere/core@npm:0.20.19":
-  version: 0.20.19
-  resolution: "@runanywhere/core@npm:0.20.19"
+"@runanywhere/core@https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-core-0.21.0.tgz":
+  version: 0.21.0
+  resolution: "@runanywhere/core@https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-core-0.21.0.tgz"
   dependencies:
     "@bufbuild/protobuf": ^2.12.1
-    "@runanywhere/proto-ts": 0.20.19
+    "@runanywhere/proto-ts": 0.21.0
     long: ^5.3.2
     protobufjs: ^7.5.8
   peerDependencies:
@@ -2367,72 +2367,58 @@ __metadata:
       optional: true
     react-native-fs:
       optional: true
-  checksum: 877f652fffad82adae6e27f6369c80f0758906b3aec3f52c706852a7125bd387c7702189ab05002b8a5d378924dc743528d71ae1217a9e49be49868556039705
+  checksum: 0ee727b95e67891962d749d6604aa340ca0bbe86e8751f0726f4b7dbd29534b777cfb71fc34de72f64031911b4e5ee6bd5fcf7493becbdc85481475b5d29c7d5
   languageName: node
   linkType: hard
 
-"@runanywhere/llamacpp@npm:0.20.19":
-  version: 0.20.19
-  resolution: "@runanywhere/llamacpp@npm:0.20.19"
+"@runanywhere/llamacpp@https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-llamacpp-0.21.0.tgz":
+  version: 0.21.0
+  resolution: "@runanywhere/llamacpp@https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-llamacpp-0.21.0.tgz"
   dependencies:
     "@bufbuild/protobuf": ^2.12.1
-    "@runanywhere/proto-ts": 0.20.19
+    "@runanywhere/proto-ts": 0.21.0
   peerDependencies:
-    "@runanywhere/core": ">=0.20.19"
+    "@runanywhere/core": ">=0.21.0"
     react: ">=19.0.0"
     react-native: ">=0.83.1"
     react-native-nitro-modules: ^0.33.9
-  checksum: dddad4a76df11ab271e7fb174d60a02ac1488754869b306c5085dc016f1536fa00a47dee6daf9317a3c4d789f38318d5c8f618efc88d9a03ad6346e23c6b1b1e
+  checksum: 6b1fe37d4f19b9a6efd86ac66fc240ca1193be81016639eda54890e0023b4ab35a48529a27fade5a8e17850ed1889567158405d954a39fc126ead2bcf9bbbea9
   languageName: node
   linkType: hard
 
-"@runanywhere/mlx@npm:0.20.19":
-  version: 0.20.19
-  resolution: "@runanywhere/mlx@npm:0.20.19"
+"@runanywhere/mlx@https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-mlx-0.21.0.tgz":
+  version: 0.21.0
+  resolution: "@runanywhere/mlx@https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-mlx-0.21.0.tgz"
   peerDependencies:
-    "@runanywhere/core": ">=0.20.19"
+    "@runanywhere/core": ">=0.21.0"
     react: ">=19.0.0"
     react-native: ">=0.83.1"
     react-native-nitro-modules: ^0.33.9
-  checksum: c966c02575dc5a1dc85a4c31a563e0da77e2d3c980bf9f999d1b7aebcea71b54791244f603152d7afd1dc952ebf58aadb99069aa40f75b35661aa1178692a121
+  checksum: 4013719b3b81478c4963724881fb80f0a5608c721f1144c5ad7f73a302ff9e5eaa1c242b645220959b9d43bbd9fa4448238262f96266e181c357afa03a36c419
   languageName: node
   linkType: hard
 
-"@runanywhere/onnx@npm:0.20.19":
-  version: 0.20.19
-  resolution: "@runanywhere/onnx@npm:0.20.19"
+"@runanywhere/onnx@https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-onnx-0.21.0.tgz":
+  version: 0.21.0
+  resolution: "@runanywhere/onnx@https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-onnx-0.21.0.tgz"
   dependencies:
     "@bufbuild/protobuf": ^2.12.1
-    "@runanywhere/proto-ts": 0.20.19
+    "@runanywhere/proto-ts": 0.21.0
   peerDependencies:
-    "@runanywhere/core": ">=0.20.19"
+    "@runanywhere/core": ">=0.21.0"
     react: ">=19.0.0"
     react-native: ">=0.83.1"
     react-native-nitro-modules: ^0.33.9
-  checksum: f0d3db99d037930af2e981ed5c17c72e423856013db044d2ff1dbd3a1571bfa922fd2afb2c4742c44842e0ce0e3e8c10f6ee44f0a6048e6cccb4cbd7fef3dcc4
+  checksum: 2746b8fe7a1708f6afd268d159ae6ce068efb643f55353b87606c9dc83a3756c95684f731eb866546e201dbd31d2dd16135d6bcc0732ad896762a792fe845c22
   languageName: node
   linkType: hard
 
-"@runanywhere/proto-ts@npm:0.20.19":
-  version: 0.20.19
-  resolution: "@runanywhere/proto-ts@npm:0.20.19"
+"@runanywhere/proto-ts@https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-proto-ts-0.21.0.tgz":
+  version: 0.21.0
+  resolution: "@runanywhere/proto-ts@https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-proto-ts-0.21.0.tgz"
   dependencies:
     "@bufbuild/protobuf": ^2.12.1
-  checksum: 7ce88edb7d6c67beb21e19618b7855b601bf984b75ab00756a3b499ac90c572622fd0c8da86d6643306fd270f36cab3ff1e01dcd3d43ad4bc05426abdea360b5
-  languageName: node
-  linkType: hard
-
-"@runanywhere/qhexrt@npm:0.20.19":
-  version: 0.20.19
-  resolution: "@runanywhere/qhexrt@npm:0.20.19"
-  dependencies:
-    "@runanywhere/proto-ts": 0.20.19
-  peerDependencies:
-    "@runanywhere/core": ">=0.20.19"
-    react: ">=19.0.0"
-    react-native: ">=0.83.1"
-    react-native-nitro-modules: ^0.33.9
-  checksum: a3c0057349f04f6e1e234318c42b6106a2880a99310bdee67a51245cf2a9eaa451229139f8a5126caeec91674687ffca7375e4dea35bff8be6ffe0dbf30234e5
+  checksum: 594fda9e57d2ac78653fbc77fe81360b38e73675cae4a52bd5474cd2cb965b236248ad0b26c4691c80783b80e65433b80b4a4391c3075074d00806eb700671c2
   languageName: node
   linkType: hard
 
@@ -7395,12 +7381,11 @@ __metadata:
     "@react-native/typescript-config": 0.83.1
     "@react-navigation/native": ^7.1.24
     "@react-navigation/stack": ^7.6.16
-    "@runanywhere/core": 0.20.19
-    "@runanywhere/llamacpp": 0.20.19
-    "@runanywhere/mlx": 0.20.19
-    "@runanywhere/onnx": 0.20.19
-    "@runanywhere/proto-ts": 0.20.19
-    "@runanywhere/qhexrt": 0.20.19
+    "@runanywhere/core": "https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-core-0.21.0.tgz"
+    "@runanywhere/llamacpp": "https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-llamacpp-0.21.0.tgz"
+    "@runanywhere/mlx": "https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-mlx-0.21.0.tgz"
+    "@runanywhere/onnx": "https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-onnx-0.21.0.tgz"
+    "@runanywhere/proto-ts": "https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-proto-ts-0.21.0.tgz"
     "@types/jest": ^29.5.12
     "@types/node": ^22.10.2
     "@types/react": ~19.1.0

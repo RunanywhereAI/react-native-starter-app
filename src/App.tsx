@@ -54,19 +54,6 @@ const App: React.FC = () => {
           console.log('MLX backend not available:', mlxError);
         }
 
-        // QHexRT (Qualcomm Hexagon NPU) is an Android-only backend. register()
-        // resolves to false on unsupported devices, so this is additive and
-        // safe to call unconditionally.
-        try {
-          const { QHexRT } = await import('@runanywhere/qhexrt');
-          const qhexrtRegistered = await QHexRT.register();
-          if (!qhexrtRegistered) {
-            console.log('QHexRT (NPU) backend not available on this device');
-          }
-        } catch (qhexrtError) {
-          console.log('QHexRT backend not available:', qhexrtError);
-        }
-
         // Register default models
         await registerDefaultModels();
 
