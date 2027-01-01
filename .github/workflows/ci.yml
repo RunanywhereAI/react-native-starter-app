@@ -1,0 +1,93 @@
+name: CI
+
+# What this gate proves: a clean clone of this repo installs the RunAnywhere SDK
+# from npm and builds the app for Android and iOS.
+#
+# The install uses the committed yarn.lock as it is. To move the SDK, edit
+# package.json, run `yarn install` and commit both files.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  javascript:
+    name: Typecheck and bundle
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: corepack enable
+      - name: Install dependencies (SDK from npm)
+        run: yarn install --immutable
+      - name: Typecheck
+        run: yarn typecheck
+      # A debug build of the app does not bundle the JavaScript, so do it here.
+      - name: Bundle for both platforms
+        run: |
+          for platform in android ios; do
+            yarn react-native bundle --platform "$platform" --dev false --entry-file index.js \
+              --bundle-output "$RUNNER_TEMP/$platform.bundle" --assets-dest "$RUNNER_TEMP/$platform-assets"
+          done
+
+  android:
+    name: Assemble debug APK
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: gradle/actions/setup-gradle@v6
+      - run: corepack enable
+      - name: Install dependencies (SDK from npm)
+        run: yarn install --immutable
+      - name: Assemble debug APK
+        working-directory: android
+        run: ./gradlew :app:assembleDebug -PreactNativeArchitectures=arm64-v8a --no-daemon --stacktrace
+
+  ios:
+    name: Build (iOS Simulator)
+    # The SDK needs Xcode 26, which only the macOS 26 image has.
+    runs-on: macos-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: corepack enable
+      - name: Install dependencies (SDK from npm)
+        run: yarn install --immutable
+      - name: Install pods
+        working-directory: ios
+        run: pod install
+      # A simulator build needs no signing identity.
+      - name: Build app
+        working-directory: ios
+        run: |
+          xcodebuild \
+            -workspace RunAnywhereStarter.xcworkspace \
+            -scheme RunAnywhereStarter \
+            -configuration Debug \
+            -destination 'generic/platform=iOS Simulator' \
+            ARCHS=arm64 \
+            CODE_SIGNING_ALLOWED=NO \
+            build
