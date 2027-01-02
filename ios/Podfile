@@ -52,5 +52,13 @@ target 'RunAnywhereStarter' do
         end
       end
     end
+
+    # fmt 11 does not compile as C++20 with Xcode 26.4 and later ("call to consteval
+    # function ... is not a constant expression"). C++17 keeps that code path off.
+    installer.pods_project.targets.select { |target| target.name == 'fmt' }.each do |target|
+      target.build_configurations.each do |build_config|
+        build_config.build_settings['CLANG_CXX_LANGUAGE_STANDARD'] = 'gnu++17'
+      end
+    end
   end
 end
