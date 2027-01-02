@@ -2345,12 +2345,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@runanywhere/core@https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-core-0.21.0.tgz":
-  version: 0.21.0
-  resolution: "@runanywhere/core@https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-core-0.21.0.tgz"
+"@runanywhere/core@https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.1/runanywhere-core-0.21.1.tgz":
+  version: 0.21.1
+  resolution: "@runanywhere/core@https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.1/runanywhere-core-0.21.1.tgz"
   dependencies:
     "@bufbuild/protobuf": ^2.12.1
-    "@runanywhere/proto-ts": 0.21.0
+    "@runanywhere/proto-ts": 0.21.1
     long: ^5.3.2
     protobufjs: ^7.5.8
   peerDependencies:
@@ -2367,58 +2367,58 @@ __metadata:
       optional: true
     react-native-fs:
       optional: true
-  checksum: 0ee727b95e67891962d749d6604aa340ca0bbe86e8751f0726f4b7dbd29534b777cfb71fc34de72f64031911b4e5ee6bd5fcf7493becbdc85481475b5d29c7d5
+  checksum: b5185bba38ea12e30168eb59061d85158dfa039bf4b87a35bf031c608154acab02af61b83f6be79620fe5129ab9fa4a92efc88c5159a3ddac557baf10c991767
   languageName: node
   linkType: hard
 
-"@runanywhere/llamacpp@https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-llamacpp-0.21.0.tgz":
-  version: 0.21.0
-  resolution: "@runanywhere/llamacpp@https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-llamacpp-0.21.0.tgz"
+"@runanywhere/llamacpp@https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.1/runanywhere-llamacpp-0.21.1.tgz":
+  version: 0.21.1
+  resolution: "@runanywhere/llamacpp@https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.1/runanywhere-llamacpp-0.21.1.tgz"
   dependencies:
     "@bufbuild/protobuf": ^2.12.1
-    "@runanywhere/proto-ts": 0.21.0
+    "@runanywhere/proto-ts": 0.21.1
   peerDependencies:
-    "@runanywhere/core": ">=0.21.0"
+    "@runanywhere/core": ">=0.21.1"
     react: ">=19.0.0"
     react-native: ">=0.83.1"
     react-native-nitro-modules: ^0.33.9
-  checksum: 6b1fe37d4f19b9a6efd86ac66fc240ca1193be81016639eda54890e0023b4ab35a48529a27fade5a8e17850ed1889567158405d954a39fc126ead2bcf9bbbea9
+  checksum: bbc873d3208c57654f9a40295d956aaf90a15a98d13e8af0452226f6dec60058b0de8457c4d7f1752619c0e55c0e36fec5f0654ddab52dc00fb069f86550745a
   languageName: node
   linkType: hard
 
-"@runanywhere/mlx@https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-mlx-0.21.0.tgz":
-  version: 0.21.0
-  resolution: "@runanywhere/mlx@https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-mlx-0.21.0.tgz"
+"@runanywhere/mlx@https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.1/runanywhere-mlx-0.21.1.tgz":
+  version: 0.21.1
+  resolution: "@runanywhere/mlx@https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.1/runanywhere-mlx-0.21.1.tgz"
   peerDependencies:
-    "@runanywhere/core": ">=0.21.0"
+    "@runanywhere/core": ">=0.21.1"
     react: ">=19.0.0"
     react-native: ">=0.83.1"
     react-native-nitro-modules: ^0.33.9
-  checksum: 4013719b3b81478c4963724881fb80f0a5608c721f1144c5ad7f73a302ff9e5eaa1c242b645220959b9d43bbd9fa4448238262f96266e181c357afa03a36c419
+  checksum: fed56b1436b5d1db6eb49865817210b583eba4384ff1e9df95c3f6266d6ca995bcb871080a70a5cad12c41e289beb9cc56d7a2f6eceb167a2255ffdf6ba6101b
   languageName: node
   linkType: hard
 
-"@runanywhere/onnx@https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-onnx-0.21.0.tgz":
-  version: 0.21.0
-  resolution: "@runanywhere/onnx@https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-onnx-0.21.0.tgz"
+"@runanywhere/onnx@https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.1/runanywhere-onnx-0.21.1.tgz":
+  version: 0.21.1
+  resolution: "@runanywhere/onnx@https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.1/runanywhere-onnx-0.21.1.tgz"
   dependencies:
     "@bufbuild/protobuf": ^2.12.1
-    "@runanywhere/proto-ts": 0.21.0
+    "@runanywhere/proto-ts": 0.21.1
   peerDependencies:
-    "@runanywhere/core": ">=0.21.0"
+    "@runanywhere/core": ">=0.21.1"
     react: ">=19.0.0"
     react-native: ">=0.83.1"
     react-native-nitro-modules: ^0.33.9
-  checksum: 2746b8fe7a1708f6afd268d159ae6ce068efb643f55353b87606c9dc83a3756c95684f731eb866546e201dbd31d2dd16135d6bcc0732ad896762a792fe845c22
+  checksum: b648263a1bff920e7b3795885817bd398c1d82f8fdd56fcb9a7aa53772b313ef2a68be496ffce60800100164cab2f7038a8c4f290357cc9b4d4c845c8b297e82
   languageName: node
   linkType: hard
 
-"@runanywhere/proto-ts@https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-proto-ts-0.21.0.tgz":
-  version: 0.21.0
-  resolution: "@runanywhere/proto-ts@https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-proto-ts-0.21.0.tgz"
+"@runanywhere/proto-ts@https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.1/runanywhere-proto-ts-0.21.1.tgz":
+  version: 0.21.1
+  resolution: "@runanywhere/proto-ts@https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.1/runanywhere-proto-ts-0.21.1.tgz"
   dependencies:
     "@bufbuild/protobuf": ^2.12.1
-  checksum: 594fda9e57d2ac78653fbc77fe81360b38e73675cae4a52bd5474cd2cb965b236248ad0b26c4691c80783b80e65433b80b4a4391c3075074d00806eb700671c2
+  checksum: aa10c6ae2034a470803e89fa7603e673bba04e9b400b67c6f8d1a8e4685ecc06765b081904b63d2eca5b173a205346a20c2e8bead39756780bc8adb72fe15d8d
   languageName: node
   linkType: hard
 
@@ -7381,11 +7381,11 @@ __metadata:
     "@react-native/typescript-config": 0.83.1
     "@react-navigation/native": ^7.1.24
     "@react-navigation/stack": ^7.6.16
-    "@runanywhere/core": "https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-core-0.21.0.tgz"
-    "@runanywhere/llamacpp": "https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-llamacpp-0.21.0.tgz"
-    "@runanywhere/mlx": "https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-mlx-0.21.0.tgz"
-    "@runanywhere/onnx": "https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-onnx-0.21.0.tgz"
-    "@runanywhere/proto-ts": "https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-proto-ts-0.21.0.tgz"
+    "@runanywhere/core": "https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.1/runanywhere-core-0.21.1.tgz"
+    "@runanywhere/llamacpp": "https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.1/runanywhere-llamacpp-0.21.1.tgz"
+    "@runanywhere/mlx": "https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.1/runanywhere-mlx-0.21.1.tgz"
+    "@runanywhere/onnx": "https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.1/runanywhere-onnx-0.21.1.tgz"
+    "@runanywhere/proto-ts": "https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.1/runanywhere-proto-ts-0.21.1.tgz"
     "@types/jest": ^29.5.12
     "@types/node": ^22.10.2
     "@types/react": ~19.1.0

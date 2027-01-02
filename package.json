@@ -15,11 +15,11 @@
   "dependencies": {
     "@react-navigation/native": "^7.1.24",
     "@react-navigation/stack": "^7.6.16",
-    "@runanywhere/core": "https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-core-0.21.0.tgz",
-    "@runanywhere/llamacpp": "https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-llamacpp-0.21.0.tgz",
-    "@runanywhere/mlx": "https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-mlx-0.21.0.tgz",
-    "@runanywhere/onnx": "https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-onnx-0.21.0.tgz",
-    "@runanywhere/proto-ts": "https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-proto-ts-0.21.0.tgz",
+    "@runanywhere/core": "https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.1/runanywhere-core-0.21.1.tgz",
+    "@runanywhere/llamacpp": "https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.1/runanywhere-llamacpp-0.21.1.tgz",
+    "@runanywhere/mlx": "https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.1/runanywhere-mlx-0.21.1.tgz",
+    "@runanywhere/onnx": "https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.1/runanywhere-onnx-0.21.1.tgz",
+    "@runanywhere/proto-ts": "https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.1/runanywhere-proto-ts-0.21.1.tgz",
     "react": "19.2.0",
     "react-native": "0.83.1",
     "react-native-fs": "^2.20.0",
@@ -54,10 +54,10 @@
     "node": ">=18"
   },
   "resolutions": {
-    "@runanywhere/core": "https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-core-0.21.0.tgz",
-    "@runanywhere/llamacpp": "https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-llamacpp-0.21.0.tgz",
-    "@runanywhere/mlx": "https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-mlx-0.21.0.tgz",
-    "@runanywhere/onnx": "https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-onnx-0.21.0.tgz",
-    "@runanywhere/proto-ts": "https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.0/runanywhere-proto-ts-0.21.0.tgz"
+    "@runanywhere/core": "https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.1/runanywhere-core-0.21.1.tgz",
+    "@runanywhere/llamacpp": "https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.1/runanywhere-llamacpp-0.21.1.tgz",
+    "@runanywhere/mlx": "https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.1/runanywhere-mlx-0.21.1.tgz",
+    "@runanywhere/onnx": "https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.1/runanywhere-onnx-0.21.1.tgz",
+    "@runanywhere/proto-ts": "https://github.com/RunanywhereAI/runanywhere-sdks/releases/download/v0.21.1/runanywhere-proto-ts-0.21.1.tgz"
   }
 }

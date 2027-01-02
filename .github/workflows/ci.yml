@@ -59,9 +59,6 @@ jobs:
       - run: corepack enable
       - name: Install dependencies (SDK from npm)
         run: yarn install --immutable
-      # Only until the SDK version with these fixes is published.
-      - name: Apply the SDK's build fixes to the installed packages
-        run: patch -p1 -d node_modules/@runanywhere < sdk-fixes.patch
       # The SDK's native code asks for exactly this CMake, and the runner does not have it.
       - name: Install CMake 3.30.5
         run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "cmake;3.30.5" > /dev/null
@@ -82,9 +79,6 @@ jobs:
       - run: corepack enable
       - name: Install dependencies (SDK from npm)
         run: yarn install --immutable
-      # Only until the SDK version with these fixes is published.
-      - name: Apply the SDK's build fixes to the installed packages
-        run: patch -p1 -d node_modules/@runanywhere < sdk-fixes.patch
       - name: Install pods
         working-directory: ios
         run: pod install

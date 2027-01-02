@@ -19,7 +19,7 @@ and a voice agent. Inference runs locally through the SDK's C++ core, so apart f
 downloading the model files there is no server involved. Copy a screen, point it at your own
 model, and you have the shape of a real app.
 
-Every `@runanywhere/*` package is pinned to 0.21.0.
+Every `@runanywhere/*` package is pinned to 0.21.1.
 
 ## What it demonstrates
 
